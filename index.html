@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TheeOval Store</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">TO</div>
+          <h1>TheeOval Store</h1>
+        </div>
+
+        <div class="search-bar">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+          />
+        </div>
+
+        <div class="header-buttons">
+          <button class="cart-btn" id="cartBtn">
+            🛒
+            <span class="cart-badge hidden" id="cartBadge">0</span>
+          </button>
+          <button class="btn btn-primary" id="adminToggle">
+            Manage Products
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="categories" id="categoriesBar">
+      <div class="categories-content" id="categoriesContent"></div>
+    </div>
+
+    <main class="main">
+      <div id="storeView">
+        <div class="products-header">
+          <h2 id="categoryTitle">All Products</h2>
+          <p id="productCount">0 products found</p>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+
+      <div class="admin-panel" id="adminPanel">
+        <div class="admin-header">
+          <h2>Product Management</h2>
+          <div class="admin-actions">
+            <button class="btn btn-success" id="addProductBtn">
+              + Add Product
+            </button>
+            <button class="btn btn-primary" id="exportProductsBtn">
+              📥 Export
+            </button>
+            <label class="btn btn-primary" style="cursor: pointer; margin-bottom: 0;">
+              📤 Import
+              <input type="file" id="importProductsBtn" accept=".json" style="display: none;">
+            </label>
+            <button class="btn" id="adminLogoutBtn" style="background: #ef4444; color: white;">
+              🚪 Logout
+            </button>
+          </div>
+        </div>
+
+        <div class="edit-form hidden" id="editForm">
+          <h3 id="formTitle">Edit Product</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Product Name</label>
+              <input type="text" id="editName" />
+            </div>
+            <div class="form-group">
+              <label>Price (KSh)</label>
+              <input type="number" id="editPrice" />
+            </div>
+            <div class="form-group">
+              <label>Old Price (KSh)</label>
+              <input type="number" id="editOldPrice" />
+            </div>
+            <div class="form-group">
+              <label>Category</label>
+              <select id="editCategory"></select>
+            </div>
+            <div class="form-group full-width">
+              <label>Image URL</label>
+              <input type="text" id="editImage" />
+            </div>
+            <div class="form-group full-width">
+              <label>Description</label>
+              <textarea id="editDescription" rows="4"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" id="saveProductBtn">💾 Save</button>
+            <button class="btn" id="cancelEditBtn" style="background: #e5e7eb">
+              Cancel
+            </button>
+          </div>
+        </div>
+
+        <div class="admin-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th style="text-align: right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminProductsList"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <div class="modal" id="productModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modalProductName"></h2>
+          <button class="close-btn" id="closeProductModal">×</button>
+        </div>
+        <div class="modal-body">
+          <div class="product-detail-grid">
+            <div>
+              <img
+                id="modalProductImage"
+                style="width: 100%; border-radius: 8px"
+              />
+            </div>
+            <div>
+              <p
+                id="modalProductCategory"
+                style="
+                  display: inline-block;
+                  background: #fed7aa;
+                  color: #9a3412;
+                  padding: 0.25rem 0.75rem;
+                  border-radius: 999px;
+                  font-size: 0.875rem;
+                  margin-bottom: 1rem;
+                "
+              ></p>
+              <div id="modalProductRating" style="margin-bottom: 1rem"></div>
+              <div id="modalProductPrice" style="margin-bottom: 1.5rem"></div>
+              <div style="margin-bottom: 1.5rem">
+                <h3
+                  style="
+                    font-weight: 600;
+                    font-size: 1.125rem;
+                    margin-bottom: 0.5rem;
+                  "
+                >
+                  Description
+                </h3>
+                <p id="modalProductDescription" style="color: #6b7280"></p>
+              </div>
+              <button
+                class="btn btn-primary"
+                id="modalAddToCart"
+                style="
+                  width: 100%;
+                  padding: 0.75rem;
+                  font-size: 1.125rem;
+                  font-weight: 600;
+                "
+              >
+                🛒 Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="cartModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Shopping Cart (<span id="cartItemCount">0</span>)</h2>
+          <button class="close-btn" id="closeCartModal">×</button>
+        </div>
+        <div class="modal-body">
+          <div class="cart-items" id="cartItems"></div>
+        </div>
+        <div class="cart-footer hidden" id="cartFooter">
+          <div class="cart-total">
+            <span class="cart-total-label">Total:</span>
+            <span class="cart-total-amount" id="cartTotalAmount">KSh 0</span>
+          </div>
+          <button
+            class="btn btn-success"
+            id="orderWhatsAppBtn"
+            style="
+              width: 100%;
+              padding: 0.75rem;
+              font-size: 1.125rem;
+              font-weight: 600;
+            "
+          >
+            💬 Order on WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3 style="margin-bottom: 1rem; font-size: 1.25rem;">TheeOval Store</h3>
+            <div class="footer-links">
+                <a href="about us.html">About Us</a>
+                <a href="contact us.html">Contact Us</a>
+                <a href="social media.html">Social media</a>
+                <a href="return.html">Returns</a>
+                <a href="payment info.html">Payment info</a>
+            </div>
+            <p>&copy; 2026 TheeOval Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>

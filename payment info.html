@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Information - TheeOval Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f9fafb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        .header {
+            background: white;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            padding: 1rem;
+        }
+
+        .header-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.25rem;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .back-btn {
+            margin-left: auto;
+            padding: 0.5rem 1rem;
+            background: #f97316;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+
+        .back-btn:hover {
+            background: #ea580c;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            margin-bottom: 4rem;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: #1f2937;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #6b7280;
+            margin-bottom: 3rem;
+        }
+
+        .payment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .payment-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid #f97316;
+        }
+
+        .payment-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .payment-card h3 {
+            color: #f97316;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .payment-card p {
+            color: #4b5563;
+            margin-bottom: 0.5rem;
+        }
+
+        .payment-card strong {
+            color: #1f2937;
+        }
+
+        .section {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #f97316;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section p {
+            color: #4b5563;
+            margin-bottom: 1rem;
+        }
+
+        .section ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section ul li {
+            margin-bottom: 0.5rem;
+            color: #4b5563;
+        }
+
+        /* Footer Styles */
+        .footer {
+            background: #1f2937;
+            color: #e5e7eb;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-content p {
+            margin: 0.5rem 0;
+        }
+
+        .footer-links {
+            margin: 1rem 0;
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #f97316;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: #ea580c;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+
+            .payment-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TO</div>
+                <h1>TheeOval Store</h1>
+            </a>
+            <a href="index.html" class="back-btn">← Back to Store</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Payment Methods</h1>
+        <p class="subtitle">We offer multiple secure and convenient payment options</p>
+
+        <div class="payment-grid">
+            <div class="payment-card">
+                <div class="payment-icon">💳</div>
+                <h3>M-Pesa</h3>
+                <p>Pay instantly via M-Pesa - the fastest and most convenient method!</p>
+                <p><strong>How to pay:</strong></p>
+                <p>1. Add items to cart</p>
+                <p>2. Click "Order on WhatsApp"</p>
+                <p>3. Confirm order details</p>
+                <p>4. Pay to our M-Pesa Till Number</p>
+                <p style="margin-top: 1rem;"><strong>Mpesa Number:</strong> 0720636841</p>
+            </div>
+
+            <div class="payment-card">
+                <div class="payment-icon">💰</div>
+                <h3>Cash on Delivery</h3>
+                <p>Pay with cash when you receive your order at your doorstep.</p>
+                <p><strong>How it works:</strong></p>
+                <p>1. Place your order</p>
+                <p>2. Select "Cash on Delivery"</p>
+                <p>3. Receive your package</p>
+                <p>4. Pay the delivery agent in cash</p>
+                <p style="margin-top: 1rem;"><strong>Available:</strong> Select areas in Nairobi</p>
+                <p style="font-size: 0.875rem; color: #9ca3af;">Additional fee may apply</p>
+            </div>
+
+            <div class="payment-card">
+                <div class="payment-icon">🏦</div>
+                <h3>Bank Transfer</h3>
+                <p>Direct bank transfer for bulk and wholesale orders.</p>
+                <p><strong>Bank Details:</strong></p>
+                <p>Bank: KCB BANK</p>
+                <p>Account Name: TheeOval Store</p>
+                <p>Account Number: 128 1717 924</p>
+                <p style="margin-top: 1rem;"><strong>Note:</strong> Please send payment confirmation via WhatsApp or
+                    email after transfer.</p>
+            </div>
+
+
+        </div>
+
+        <div class="section">
+            <h2>🔒 Payment Security</h2>
+            <p>Your security is our priority. Here's how we protect your transactions:</p>
+            <ul>
+                <li><strong>SSL Encryption:</strong> All transactions are encrypted using 256-bit SSL technology</li>
+                <li><strong>PCI Compliance:</strong> We follow international payment security standards</li>
+                <li><strong>No Data Storage:</strong> We never store your card details on our servers</li>
+                <li><strong>Secure Gateways:</strong> All payments processed through verified payment gateways</li>
+                <li><strong>Fraud Protection:</strong> Advanced fraud detection and prevention systems</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📞 Need Help?</h2>
+            <p>If you have any questions about payments or encounter any issues, our support team is here to help:</p>
+            <p style="margin-top: 1rem;"><strong>WhatsApp:</strong> +254 720 636 841</p>
+            <p><strong>Email:</strong> theeovalstore@gmail.com</p>
+            <p><strong>Phone:</strong> +254 720 636 841</p>
+            <p style="margin-top: 1rem;">Available Monday - Saturday, 9:00 AM - 6:00 PM (EAT)</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3 style="margin-bottom: 1rem; font-size: 1.25rem;">TheeOval Store</h3>
+            <div class="footer-links">
+                <a href="about us.html">About us</a>
+                <a href="contact us.html">Contact us</a>
+                <a href="social media.html">Social media</a>
+                <a href="return.html">Return</a>
+                <a href="payment-info.html">Payment info</a>
+            </div>
+            <p>&copy; 2026 TheeOval Store. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

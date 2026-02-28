@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - TheeOval Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f9fafb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        .header {
+            background: white;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            padding: 1rem;
+        }
+
+        .header-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.25rem;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .back-btn {
+            margin-left: auto;
+            padding: 0.5rem 1rem;
+            background: #f97316;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+
+        .back-btn:hover {
+            background: #ea580c;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 2rem;
+            color: #1f2937;
+        }
+
+        .section {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #f97316;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section p {
+            color: #4b5563;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer Styles */
+        .footer {
+            background: #1f2937;
+            color: #e5e7eb;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-content p {
+            margin: 0.5rem 0;
+        }
+
+        .footer-links {
+            margin: 1rem 0;
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #f97316;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: #ea580c;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+
+            .section {
+                padding: 1.5rem;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TO</div>
+                <h1>TheeOval Store</h1>
+            </a>
+            <a href="index.html" class="back-btn">← Back to Store</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">About TheeOval Store</h1>
+
+        <div class="section">
+            <h2>Our Story</h2>
+            <p>Welcome to TheeOval Store, Kenya's trusted destination for authentic beauty, wellness, and lifestyle
+                products.</p>
+            <p>We're dedicated to bringing you the finest selection of skincare, hair care, beauty products, and
+                lifestyle essentials from leading international and local brands.</p>
+        </div>
+
+        <div class="section">
+            <h2>Our Mission</h2>
+            <p>To provide Kenyans with easy access to genuine, high-quality beauty and wellness products at competitive
+                prices, delivered right to your doorstep with exceptional customer service.</p>
+        </div>
+
+        <div class="section">
+            <h2>Why Choose Us?</h2>
+            <p><strong>✅ 100% Authentic Products</strong> - All products are genuine and sourced from authorized
+                distributors.</p>
+            <p><strong>✅ Fast Delivery</strong> - Quick and reliable delivery across Kenya with TheeOval Express.</p>
+            <p><strong>✅ Competitive Prices</strong> - Great deals and discounts on your favorite products.</p>
+            <p><strong>✅ Secure Payment</strong> - M-Pesa, Card, Cash on Delivery, and Bank Transfer.</p>
+            <p><strong>✅ Customer Support</strong> - Dedicated team ready to help you.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3 style="margin-bottom: 1rem; font-size: 1.25rem;">TheeOval Store</h3>
+            <div class="footer-links">
+                <a href="about us.html">About us</a>
+                <a href="contact us.html">Contact us</a>
+                <a href="social media.html">Social media</a>
+                <a href="return.html">Return</a>
+                <a href="payment info.html">Payment info</a>
+            </div>
+            <p>&copy; 2026 TheeOval Store. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
